@@ -27,11 +27,18 @@ $(function () {
     //////////////////////////////////
 
     // TODO 1 - Enable the Grid
-    // toggleGrid();
+     toggleGrid();
 
 
     // TODO 2 - Create Platforms
-
+createPlatform(100,700,25,25,"blue")
+createPlatform(300,600,125,25, "violet")
+createPlatform(500,500,25,25, "violet")
+createPlatform(700,400,25,25, "violet")
+createPlatform(900,300,25,25, "violet")
+createPlatform(1100,200,25,25, "violet")
+createPlatform(1300,100,25,25, "violet")
+createPlatform(1500,0,25,25, "violet")
 
 
 
