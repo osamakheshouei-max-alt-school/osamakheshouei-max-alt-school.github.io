@@ -8,7 +8,7 @@ function registerSetup(setup) {
 }
 
 function main() {
-  ctx.clearRect(0, 0, 1400, 750); //erase the screen so you can draw everything in it's most current position
+  ctx.clearRect(0, 0, 5000, 2500); //erase the screen so you can draw everything in it's most current position
 
   if (shouldDrawGrid) {
     makeGrid();
@@ -168,7 +168,7 @@ function animate() {
       currentAnimationType === animationTypes.duck
     )
   ) {
-    frameIndex = frameIndex + 15 / frameRate;
+    frameIndex = frameIndex + 30 / frameRate;
     if (duckTimer > 0) {
       duckTimer -= 0.25;
     }
